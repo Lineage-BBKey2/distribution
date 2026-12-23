@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": 1796778849,
-      "filename": "lineage-22.2-20261209-UNOFFICIAL-zkrab-v1.24a-athena.zip",
-      "id": "7395bf9bccd768da4a0291caa3a4fb4ca521743235895e2b567d8eaae6ca54a9",
+      "datetime": 1797986841,
+      "filename": "lineage-22.2-20261223-UNOFFICIAL-zkrab-v1.25a-athena.zip",
+      "id": "e5cd397778e6deaa5c0e6b9448266bb372a8ef37d313f3fa1355a64d9690dfe5",
       "romtype": "unofficial",
-      "size": 1071461370,
-      "url": "https://github.com/Lineage-BBKey2/distribution/releases/download/v1.24a/lineage-22.2-20261209-UNOFFICIAL-zkrab-v1.24a-athena.zip",
+      "size": 1072500108,
+      "url": "https://github.com/Lineage-BBKey2/distribution/releases/download/v1.25a/lineage-22.2-20261223-UNOFFICIAL-zkrab-v1.25a-athena.zip",
       "version": "22.2"
     }
   ]
